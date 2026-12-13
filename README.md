@@ -1,1 +1,0 @@
-# uas_optimasi_kelompok5
